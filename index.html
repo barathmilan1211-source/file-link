@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>File Link</title>
+</head>
+<body style="background:#0f0f1a;color:white;text-align:center;font-family:sans-serif;">
+
+  <h1>File Download</h1>
+
+  <input id="fileId" placeholder="File ID">
+  <button onclick="go()">Open</button>
+
+  <script>
+    function go() {
+      const id = document.getElementById("fileId").value;
+      const server = "http://YOUR_PUBLIC_IP:3000/download/";
+      window.location.href = server + id;
+    }
+  </script>
+
+</body>
+</html>
